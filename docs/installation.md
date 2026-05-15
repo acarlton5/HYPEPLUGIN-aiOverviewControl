@@ -75,7 +75,7 @@ command -v codexbar
 ## 4. Restart DMS
 
 ```bash
-dms restart
+hype restart
 ```
 
 Then:
@@ -107,7 +107,7 @@ To upgrade without losing DMS-saved settings:
 cp -a AiOverviewControlWidget.qml AiOverviewControlSettings.qml plugin.json get-* README.md CHANGELOG.md LICENSE docs \
   ~/.config/DankMaterialShell/plugins/AiOverviewControl/
 chmod +x ~/.config/DankMaterialShell/plugins/AiOverviewControl/get-*
-dms restart
+hype restart
 ```
 
 Widget preferences are stored in the DMS settings store, not in plugin files.

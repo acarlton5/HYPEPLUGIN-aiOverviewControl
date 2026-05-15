@@ -55,7 +55,7 @@ mkdir -p ~/.config/DankMaterialShell/plugins/AiOverviewControl
 cp -a AiOverviewControlWidget.qml AiOverviewControlSettings.qml plugin.json get-* README.md CHANGELOG.md LICENSE docs screenshot.png \
   ~/.config/DankMaterialShell/plugins/AiOverviewControl/
 chmod +x ~/.config/DankMaterialShell/plugins/AiOverviewControl/get-*
-dms restart
+hype restart
 ```
 
 Full installation guide: [docs/installation.md](./docs/installation.md)
@@ -182,7 +182,7 @@ mkdir -p ~/.config/DankMaterialShell/plugins/AiOverviewControl
 cp -a AiOverviewControlWidget.qml AiOverviewControlSettings.qml plugin.json get-* README.md CHANGELOG.md LICENSE docs screenshot.png \
   ~/.config/DankMaterialShell/plugins/AiOverviewControl/
 chmod +x ~/.config/DankMaterialShell/plugins/AiOverviewControl/get-*
-dms restart
+hype restart
 ```
 
 Depois abra as configuracoes do DMS, habilite **AiOverviewControl** e adicione o widget a uma secao da DankBar.
